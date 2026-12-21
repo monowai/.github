@@ -1,7 +1,7 @@
-FROM eclipse-temurin:25-jre-alpine
+FROM eclipse-temurin:25.0.5.1_2-jre-alpine-3.24
 
 # Sentry OpenTelemetry Agent Configuration
-ENV SENTRY_VERSION=8.58.0
+ENV SENTRY_VERSION=8.69.0
 ENV SENTRY_AUTO_INIT="false"
 ENV SENTRY_ENABLED="true"
 ENV SENTRY_ENVIRONMENT="production"
